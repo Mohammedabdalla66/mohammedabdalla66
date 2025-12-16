@@ -47,7 +47,7 @@ They include **Full Stack**, **Backend APIs**, and **Mobile Applications** with 
 ---
 
 ## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mohammedabdalla66&show_icons=true&theme=default)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mohammedabdalla66&show_icons=true&theme=github&hide=issues)
 
 ---
 
